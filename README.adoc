@@ -52,7 +52,7 @@ The initiative, its projects, shared research assets and software are presented 
 |link:references/README.adoc[references/]
 |Standards and other references, grouped by publisher.
 
-|link:use-cases/README.adoc[use-cases/]
+|link:use-cases/README.md[use-cases/]
 |Use cases and corresponding Information items.
 |===
 
