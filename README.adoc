@@ -46,11 +46,14 @@ The initiative, its projects, shared research assets and software are presented 
 |link:https://github.com/iOPS-RnD/resources/wiki/References[References] (wiki)
 |Standards and other references, kept in the repository.
 
+|link:branding/README.adoc[branding/]
+|Logos and visual identity of the initiative and its projects.
+
 |link:references/README.adoc[references/]
 |Standards and other references, grouped by publisher.
 
-|link:branding/README.adoc[branding/]
-|Logos and visual identity of the initiative and its projects.
+|link:use-cases/README.adoc[use-cases/]
+|Use cases and corresponding Information items.
 |===
 
 == Scope of this repository
